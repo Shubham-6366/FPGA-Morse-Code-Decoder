@@ -1,2 +1,65 @@
-# FPGA-Morse-Code-Decoder
-FPGA-based real-time Morse code decoder using Verilog HDL, push-button input, pulse-width detection and a multiplexed seven-segment display
+# FPGA-Based Morse Code Decoder
+
+## Overview
+
+This project implements a Morse code decoder on an FPGA using Verilog HDL. Morse code is entered through a push button by varying the press duration. The corresponding alphabet is decoded and displayed on the onboard four-digit seven-segment display.
+
+The project helped me understand digital logic design, timing counters, switch debouncing and display multiplexing through practical FPGA implementation.
+
+## Features
+
+- Supports Morse code decoding for all 26 English alphabets (A–Z).
+- Differentiates dots and dashes based on button press duration.
+- Uses a two-flip-flop synchronizer and a debounce circuit for reliable button input.
+- Automatically detects the end of a character.
+- Displays the last four decoded characters using a shift register.
+- Uses onboard LEDs for input status and debugging.
+- Provides a reset switch to clear the display.
+
+## Tools and Technologies
+
+- Verilog HDL
+- Xilinx Vivado
+- FPGA development board
+- Seven-segment display
+- Digital logic design
+
+## Working Principle
+
+The duration of the push-button input is measured using a counter driven by a 100 MHz clock. A short press is considered a dot, while a long press is considered a dash.
+
+The received symbols are stored in a shift register. After a predefined idle period, the stored pattern is decoded using a lookup table and the corresponding character is displayed.
+
+Each new character shifts the previously displayed characters towards the left.
+
+## Timing Parameters
+
+| Parameter | Duration |
+|---|---|
+| Clock frequency | 100 MHz |
+| Debounce time | 20 ms |
+| Dot duration | Less than 250 ms |
+| Dash duration | 250 ms or more |
+| End-of-character gap | 600 ms |
+| Display scanning time | 1 ms per digit |
+
+## Example
+
+To display ARM:
+
+| Character | Morse Code |
+|---|---|
+| A | .- |
+| R | .-. |
+| M | -- |
+
+A pause of at least 600 ms is required after entering each character.
+
+## Limitations
+
+- Currently supports alphabetic characters only.
+- Some characters are approximated due to the limitations of a seven-segment display.
+
+## Project Demonstration
+
+A video demonstrating the working FPGA implementation will be added to this repository.
