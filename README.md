@@ -62,4 +62,4 @@ A pause of at least 600 ms is required after entering each character.
 
 ## Project Demonstration
 
-A video demonstrating the working FPGA implementation will be added to this repository.
+I tested the design on an FPGA board by entering my name in Morse code using the onboard push button. The decoded characters appeared on the four-digit seven-segment display, with older characters shifting to the left as new characters were entered.
