@@ -1,3 +1,5 @@
+
+
 # FPGA-Based Morse Code Decoder
 
 ## Overview
@@ -60,6 +62,13 @@ A pause of at least 600 ms is required after entering each character.
 - Currently supports alphabetic characters only.
 - Some characters are approximated due to the limitations of a seven-segment display.
 
-## Project Demonstration
 
-I tested the design on an FPGA board by entering my name in Morse code using the onboard push button. The decoded characters appeared on the four-digit seven-segment display, with older characters shifting to the left as new characters were entered.
+### Project Demonstration
+
+The design was tested on the Basys 3 FPGA board by entering
+my name in Morse code using the onboard push button.
+
+The decoded characters are displayed on the four-digit
+seven-segment display.
+
+[Watch the FPGA Demonstration Video](https://drive.google.com/drive/folders/1yp1tWGxMnrv86c4-G1mwe50Vpagta7zX)
