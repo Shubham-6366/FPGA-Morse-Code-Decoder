@@ -65,10 +65,8 @@ A pause of at least 600 ms is required after entering each character.
 
 ### Project Demonstration
 
-The design was tested on the Basys 3 FPGA board by entering
-my name in Morse code using the onboard push button.
+To test the design on the Basys 3 FPGA board, I entered my name in Morse code using the onboard push button.
 
-The decoded characters are displayed on the four-digit
-seven-segment display.
+Each character was decoded and displayed on the four-digit seven-segment display. As new characters were entered, the previous characters shifted towards the left, displaying my name sequentially.
 
 [Watch the FPGA Demonstration Video](https://drive.google.com/drive/folders/1yp1tWGxMnrv86c4-G1mwe50Vpagta7zX)
